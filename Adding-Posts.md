@@ -12,8 +12,11 @@ categories: category-of-the-post
 comments:   true
 
 ---
-
 ```
+4. (After page deployed) Submit new sitemap to Search Console (Click `Sitemaps` in side nav)
+  > https://dannyh79.github.io/sitemap.xml
+
+
 ### Miscs
 - Add the following snippet after external links in posts for SEO purposes: `{:rel="nofollow noopener noreferrer" target="_blank"}`
   > `[some external link](https://external.com/){:rel="nofollow noopener noreferrer" target="_blank"}`
