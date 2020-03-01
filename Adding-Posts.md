@@ -21,3 +21,9 @@ comments:   true
   1. Create a folder, with a name pattern of `slug-for-post`, in assets/images/
   2. Put images, preferably in names of digits, in the folder
   3. Use, i.e., `![](/assets/images/slug-for-post/1.png)` to acquire image asset in posts
+- Captioning: Add following snippet after caption `{: style="color:gray; font-size: 80%; text-align: center;"}`
+  ```
+  ![](/assets/some-image.jpg)
+  Some caption
+  {: style="color:gray; font-size: 80%; text-align: center;"}
+  ```
