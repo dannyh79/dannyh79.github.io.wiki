@@ -1,4 +1,4 @@
-###### As of 20200301
+###### As of 20200327
 ### Steps for Adding A Post
 1. File name: `yyyy-mm-dd-slug-for-post.md`, e.g., `2019-04-29-reduce-in-js1.md`
 2. Put file under _posts/
@@ -18,6 +18,8 @@ comments:   true
 
 
 ### Miscs
+- Use the below snippet, `{% post_url file-name-without-extension %}`,  to add internal links to posts
+  > Example: `{% post_url 2020-03-27-ruby-precedence-in-block %}`
 - Add the following snippet after external links in posts for SEO purposes: `{:rel="nofollow noopener noreferrer" target="_blank"}`
   > `[some external link](https://external.com/){:rel="nofollow noopener noreferrer" target="_blank"}`
 - Handling images assets
